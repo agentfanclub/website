@@ -28,3 +28,6 @@ pnpm-debug.log*
 
 #pnpm 
 .pnpm-store/
+
+# cf (Cloudflare CLI) build output and local state
+.cloudflare/
